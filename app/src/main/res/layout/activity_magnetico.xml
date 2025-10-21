@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".MagneticoActivity">
+
+    <TextView
+        android:id="@+id/tvTituloMagnetico"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sensor: Campo Magnético"
+        android:textSize="24sp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/tvIndicacionMagnetico"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Acerca un imán o metal al dispositivo"
+        android:layout_below="@id/tvTituloMagnetico"
+        android:layout_centerHorizontal="true"
+        android:textSize="16sp"/>
+
+    <ImageView
+        android:id="@+id/ivMagnetico"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_centerInParent="true"
+        android:src="@drawable/ic_magnet_normal" /> <TextView
+    android:id="@+id/tvFuerza"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_below="@id/ivMagnetico"
+    android:layout_centerHorizontal="true"
+    android:layout_marginTop="20dp"
+    android:text="Fuerza: 0.0 µT"
+    android:textSize="18sp"/>
+
+</RelativeLayout>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/btnListaSensores"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Ver Lista de Sensores"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnMagnetico"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2. Sensor Magnético (Visto)"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnProximidad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3. Sensor de Proximidad (Visto)"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnAcelerometro"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4. Sensor Acelerómetro (Nuevo)"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnLuz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="5. Sensor de Luz (Nuevo)"/>
+
+</LinearLayout>
